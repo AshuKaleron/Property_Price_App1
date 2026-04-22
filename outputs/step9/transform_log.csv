@@ -1,0 +1,6 @@
+,transform
+SQUARE_FT,log1p
+BHK_NO.,log1p
+TARGET(PRICE_IN_LACS),log1p
+LATITUDE,none
+LONGITUDE,none
